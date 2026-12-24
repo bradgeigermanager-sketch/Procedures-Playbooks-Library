@@ -1,0 +1,24 @@
+version: 1
+repository: "bradgeigermanager-sketch/Procedures-Playbooks-Library"
+title: "Procedures and Playbooks Library"
+description: "A source-linked catalogue of reusable decision-tree playbooks, templates, generator code and operating guidance."
+welcome: "Start with the repository overview, then inspect playbook structures and generator behavior. A generated category is a navigation hint, not a validation claim."
+start_here:
+  - "README.md"
+  - "playbook_template.json"
+  - "library_export_template.json"
+  - "playbook_generator.js"
+sections:
+  - title: "Playbook definitions and exports"
+    include:
+      - "*template*.json"
+  - title: "Generator implementation"
+    include:
+      - "*generator*.js"
+exclude:
+  - "**/.env*"
+  - "**/*secret*"
+  - "**/*credential*"
+  - "private/**"
+  - "**/private/**"
+  - "**/*personal-data*"
